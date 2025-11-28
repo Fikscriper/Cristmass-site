@@ -15,8 +15,13 @@
 }
 
 
-.text-button
+.text
 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
     text-decoration: none;
     color: #fff;   
     font-family: 'Neucha', cursive;
@@ -24,30 +29,110 @@
     line-height: 1.5;
     letter-spacing: 1;  
 
-    position: absolute;
-    text-align: center;
-    text-transform: uppercase;
+}
 
+.text-big
+{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    text-decoration: none;
+    color: #fff;   
+    font-family: 'Neucha', cursive;
+    font-size: 55px;
+    line-height: 1.5;
+    letter-spacing: 1;  
+
+}
+
+.button-big
+{
+    
+    position: relative;
+    width: 30%;
+    height: 350px;
+    margin: 50px;
+
+    left: 32%;
+    top: 50%;
+    
+    border-radius: 30px;
+    border-width: 2px;
+
+    backdrop-filter: blur(31px);
+    background: radial-gradient(118.88% 606.86% at 0% 0%, rgba(36, 197, 219, 0.15) 0%, rgba(36, 197, 219, 0) 100%);
+    border: 2px solid;
+    border-color: #24C5DB;  
+    
 }
 
 .button
 {
     
     position: relative;
-    width: 320px;
-    height: 54px;
+    width: 420px;
+    height: 50px;
 
-    left: 44%;
+    left: 42%;
     top: 50%;
     
     border-radius: 30px;
     border-width: 2px;
-    backdrop-filter: blur(31px);
 
+    backdrop-filter: blur(31px);
     background: radial-gradient(118.88% 606.86% at 0% 0%, rgba(36, 197, 219, 0.15) 0%, rgba(36, 197, 219, 0) 100%);
     border: 2px solid;
     border-color: #24C5DB;  
-     
+}
+
+.buttons-costm
+{
+    
+    width: 140;
+    height: 27; 
+    left: 50px;
+    padding-top: 7px;
+    padding-right: 32px;
+    padding-bottom: 7px;
+    padding-left: 32px;
+    gap: 10px;
+
+    backdrop-filter: blur(31px);
+    background: radial-gradient(118.88% 606.86% at 0% 0%, rgba(255, 255, 255, 0.2) 0%, rgba(157, 243, 255, 0.2) 100%);
+
+    border: 1px solid;
+    border-color: radial-gradient(104.22% 230.94% at -4.22% 0%, #FFFFFF 3.62%, rgba(36, 197, 219, 0.26) 100%);
+    border-radius: 30px;
+    border-width: 1px;
+
     
 }
 
+.layout 
+{
+    flex: 1 0 auto;
+    display: grid;
+    
+    grid-template-columns: 400px 1fr 400px;
+    height: calc(100vh - 60px);
+    overflow: hidden;
+    height: auto;
+}
+  
+.left-panel, .right-panel 
+{
+    background: rgba(0, 0, 0, 0.45);
+    padding: 20px;
+    overflow-y: auto;
+}
+
+
+.footer
+{
+    
+    background: #192F2D;
+    top: 980px;
+
+}
