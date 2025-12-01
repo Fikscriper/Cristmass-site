@@ -33,9 +33,11 @@
 
 .text-big
 {
+
     position: absolute;
     top: 50%;
     left: 50%;
+    right: 0;
     transform: translate(-50%, -50%);
 
     text-decoration: none;
@@ -51,11 +53,13 @@
 {
     
     position: relative;
-    width: 30%;
+
+    width: 37%;
     height: 350px;
     margin: 50px;
 
-    left: 32%;
+    left: 28%;
+    right: 29%;
     top: 50%;
     
     border-radius: 30px;
@@ -68,6 +72,24 @@
     
 }
 
+.tree-area
+{
+
+    background-image: url('png/Home.png');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Neucha', cursive;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 1;
+
+}
+
 .button
 {
     
@@ -75,7 +97,8 @@
     width: 420px;
     height: 50px;
 
-    left: 42%;
+    left: 39%;
+    right: 40%;
     top: 50%;
     
     border-radius: 30px;
@@ -90,8 +113,8 @@
 .buttons-costm
 {
     
-    width: 140;
-    height: 27; 
+    width: 140px;
+    height: 27px; 
     left: 50px;
     padding-top: 7px;
     padding-right: 32px;
@@ -102,10 +125,15 @@
     backdrop-filter: blur(31px);
     background: radial-gradient(118.88% 606.86% at 0% 0%, rgba(255, 255, 255, 0.2) 0%, rgba(157, 243, 255, 0.2) 100%);
 
-    border: 1px solid;
-    border-color: radial-gradient(104.22% 230.94% at -4.22% 0%, #FFFFFF 3.62%, rgba(36, 197, 219, 0.26) 100%);
-    border-radius: 30px;
+    
+    
+    border: radial-gradient(104.22% 230.94% at -4.22% 0%, #FFF 3.62%, rgba(36, 197, 219, 0.26) 100%);     
     border-width: 1px;
+    border: 1px solid;
+    border-radius: 30px;
+
+
+    
 
     
 }
@@ -125,14 +153,46 @@
 {
     background: rgba(0, 0, 0, 0.45);
     padding: 20px;
-    overflow-y: auto;
+    overflow: auto;
 }
 
 
 .footer
 {
-    
+    position:relative;
+    bottom: 0;
     background: #192F2D;
-    top: 980px;
+    align-items: center;
 
+    
+    padding: 16px 30px;
+
+}
+
+.footer-text
+{
+    position:relative;
+    left: 45%;
+    transform: translate(-50%, -50%);
+
+    text-decoration: none;
+    color: #fff;   
+    font-family: 'Neucha', cursive;
+    font-size: 23px;
+    line-height: 1.5;
+    letter-spacing: 1;  
+}
+
+.footer-text-left
+{
+    position:relative;
+    left: -8%;
+    transform: translate(-50%, -50%);
+
+    text-decoration: none;
+    color: #fff;   
+    font-family: 'Neucha', cursive;
+    font-size: 23px;
+    line-height: 1.5;
+    letter-spacing: 1;  
 }

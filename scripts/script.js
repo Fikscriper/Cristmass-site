@@ -8,7 +8,7 @@ let toys = [
         color: "красный",
         size: "большой",
         favoorite: false,
-        image: ''
+        image: 'png/h1'
     },
 
     {
@@ -19,7 +19,7 @@ let toys = [
         color: "красно-белый",
         size: "маленький",
         favoorite: false,
-        image: ''
+        image: 'png/h2'
     },
 
     {
@@ -30,7 +30,7 @@ let toys = [
         color: "желтый",
         size: "большой",
         favoorite: false,
-        image: ''
+        image: 'png/h3'
     },
 
     {
@@ -41,7 +41,7 @@ let toys = [
         color: "зеленый",
         size: "большой",
         favoorite: false,
-        image: ''
+        image: 'png/h4'
     },
 
     {
@@ -52,7 +52,7 @@ let toys = [
         color: "красный",
         size: "средний",
         favoorite: false,
-        image: ''
+        image: 'png/h5'
     },
 
     {
@@ -63,7 +63,7 @@ let toys = [
         color: "красный",
         size: "больше",
         favoorite: false,
-        image: ''
+        image: 'png/h6'
     },
 
     {
@@ -74,7 +74,7 @@ let toys = [
         color: "безцветный",
         size: "средний",
         favoorite: false,
-        image: ''
+        image: 'png/h7'
     },
 
     {
@@ -85,7 +85,7 @@ let toys = [
         color: "красный",
         size: "средний",
         favoorite: false,
-        image: ''
+        image: 'png/h8'
     },
 
     {
@@ -96,7 +96,7 @@ let toys = [
         color: "белый",
         size: "средний",
         favoorite: false,
-        image: ''
+        image: 'png/h9'
     },
 
     {
@@ -107,7 +107,7 @@ let toys = [
         color: "белый",
         size: "большой",
         favoorite: false,
-        image: ''
+        image: 'png/h10'
     },
 
     {
@@ -118,7 +118,7 @@ let toys = [
         color: "белый",
         size: "маленький",
         favoorite: false,
-        image: ''
+        image: 'png/h11'
     },
 
     {
@@ -129,7 +129,7 @@ let toys = [
         color: "белый",
         size: "большой",
         favoorite: false,
-        image: ''
+        image: 'png/h12'
     },
 
     {
@@ -140,7 +140,7 @@ let toys = [
         color: "голубой",
         size: "средний",
         favoorite: false,
-        image: ''
+        image: 'png/h13'
     },
 
     {
@@ -151,7 +151,7 @@ let toys = [
         color: "голубой",
         size: "большой",
         favoorite: false,
-        image: ''
+        image: 'png/h14'
     },
 
     {
@@ -162,7 +162,7 @@ let toys = [
         color: "голубой",
         size: "средний",
         favoorite: false,
-        image: ''
+        image: 'png/h15'
     },
 
     {
@@ -173,10 +173,30 @@ let toys = [
         color: "голубой",
         size: "маленький",
         favoorite: false,
-        image: ''
+        image: 'png/h16'
     },
 
 ]
+
+
+const toysGrid = document.querySelector(".toys-greed");
+
+
+toys.forEach((toy, index) => {
+    const toyBox = document.createElementment("div");
+    const img = document.createElement("img");
+    img.srch = toy.image;
+    img.classList.add("toy");
+    img.draggable = true;
+    img.dataset.index = index;
+
+    const coutBox = document.createElementment("div");
+    coutBox.textContent = toy.cout;
+    coutBox.style.color = "white";
+    coutBox.style.textAlign = "centet";
+    coutBox.style.fontSize = "14px";
+});
+
 
 toys.forEach(toy => {
     console.log( toy.name + " - " + toy.color + ", форма: " + toy.shape + ", количество: " + toy.cout );
@@ -211,3 +231,5 @@ let tree = {
         {id: 2, x: 160, y: 300, type: "bell_gold"}
     ]
 };
+
+
